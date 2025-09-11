@@ -145,7 +145,10 @@
                 </noscript>
 
                 <button type="submit" class="cart__checkout-button-1 button-checkout" name="checkout"{% if cart == empty %} disabled{% endif %} form="cart">
-               
+                {{ 'sections.cart.checkout' | t }}
+                <style>
+                  display:none;
+                  </style>
               </button>
 
                 {%- assign checkout_button = 'cart.general.checkout' | t -%}
